@@ -1,0 +1,20 @@
+{
+  "name": "sarkar-hotel-server",
+  "version": "1.0.0",
+  "description": "Backend REST API for SARKAR HOTEL Restaurant Management & POS System",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "seed": "node db/seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0",
+    "pg": "^8.12.0",
+    "qrcode": "^1.5.3"
+  }
+}

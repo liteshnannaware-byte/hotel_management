@@ -1,0 +1,23 @@
+{
+  "name": "sarkar-hotel-restaurant-system",
+  "version": "1.0.0",
+  "description": "Full-Stack Restaurant Management & POS System for SARKAR HOTEL",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node server/test_system.js",
+    "reset": "node server/reset_data.js",
+    "build": "cd client && npm run build",
+    "seed": "node server/db/seed.js"
+  },
+  "keywords": [
+    "restaurant-management",
+    "pos",
+    "billing",
+    "react",
+    "nodejs",
+    "postgresql",
+    "whatsapp-invoicing"
+  ],
+  "author": "SARKAR HOTEL",
+  "license": "ISC"
+}
